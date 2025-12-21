@@ -100,18 +100,6 @@ The model classifies the following particle types:
 - Training logs and evaluation artifacts are included
 
 ---
-
-## Gradio Demo Interface
-
-<img src="gradio_demo.jpg" width="800">
-
-The Gradio interface allows:
-- Uploading particle images
-- Real-time classification
-- Visualization of class probabilities and confidence scores
-
----
-
 ## Included Artifacts
 
 - Training logs

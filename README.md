@@ -11,7 +11,38 @@ quantum circuit head**, and is deployed through a **Gradio interface** for
 interactive inference.
 
 ---
+## Demo: Images & Gradio Interface
 
+### Sample Particle Images
+
+<img src="test1" width="350">
+<img src="test2.png" width="350">
+
+These examples show particle interaction images used as input to the model,
+derived from LArTPC detector projections (xy, yz, zx views encoded as RGB).
+
+---
+
+### Model Output & Class Probabilities
+
+<img src="scores.png" width="800">
+
+The model outputs class probabilities for each particle type, including
+confidence scores for the predicted class.
+
+---
+
+### Gradio Demo (Video)
+
+▶️ **Recorded Gradio demo showing real-time particle classification**  
+Click below to watch the demo:
+
+[🎥 Watch Gradio Demo](test_gradio_video.mp4)
+
+The Gradio interface allows users to upload particle images and receive
+real-time predictions with probability visualizations.
+
+---
 ## Particle Classes
 
 The model classifies the following particle types:

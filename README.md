@@ -1,6 +1,3 @@
-# hybrid-quantum-LArTPC-particle-classification
-Hybrid quantum–classical model for particle classification using LArTPC detector images.
-
 # Hybrid Quantum–Classical Particle Classification
 
 This repository contains a hybrid **quantum–classical deep learning model** for
@@ -100,19 +97,18 @@ The model classifies the following particle types:
 - Training logs and evaluation artifacts are included
 
 ---
-## Included Artifacts
+## Running the demo
 
-- Training logs
-- Confusion matrix
-- Gradio demo screenshots
+- [hybrid-quantum-LArTPC-particle-classification.ipynb](hybrid-quantum-LArTPC-particle-classification.ipynb)
 
----
+The notebook uses Google Drive paths under `/content/drive/MyDrive/physics/`. Update the paths to your data before training. The [Gradio script](gradio_particle_classifier.py) looks for a compatible checkpoint in the working directory (`model_weights_only.weights.h5`, `model_weights_only.h5` or `best_physics_aware.h5`). These files are absent from this checkout. The recorded video and example predictions above can be viewed without training.
+
 
 ## Notes
 
 - The notebook is intended for **experimentation and reference**
 - Full retraining is computationally expensive
-- Model weights may not be included
+- Inference requires separately supplied model weights.
 - This is not a production deployment
 
 ---
